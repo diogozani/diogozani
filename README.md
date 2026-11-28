@@ -10,6 +10,8 @@ I'm a backend Python developer based in São Paulo, Brazil. Before writing code 
 
 **How I work:** Backend first. I build APIs, integrations and scheduled jobs in Python, starting from the business rule and working back to the code. I use AI coding tools daily and review everything I ship.
 
+**What drives me:** I'm fascinated by open source and I study artificial intelligence constantly. The agent system above is where I put that study into practice.
+
 **Languages:** Portuguese (native), English (fluent), Italian and Spanish (intermediate)
 
 **Fun fact:** I got into programming in 2007 by scripting [OpenKore](https://github.com/OpenKore/openkore), the open-source Ragnarok Online bot. My first agent farmed Porings. The current ones restock a real store.
