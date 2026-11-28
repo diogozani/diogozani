@@ -4,7 +4,7 @@ I'm a backend Python developer based in São Paulo, Brazil. Before writing code 
 
 - [zpl-to-pdf](https://github.com/diogozani/zpl-to-pdf): converts marketplace ZPL shipping labels to PDF in the browser. [Live demo](https://etiquetas-idealcooler.vercel.app)
 - [idc-agentes](https://github.com/diogozani/idc-agentes): daily low-stock alert for Tiny ERP, with a reorder report sent by email
-- An agent system that runs a real store: scheduled Python jobs on GitHub Actions for purchasing, pricing and finance, integrated with the Tiny ERP and Mercado Livre APIs, with a dashboard to monitor each agent and send it orders (private repository — [architecture write-up here](https://github.com/diogozani/how-agents-run-a-store))
+- An agent system that runs a real store: scheduled Python jobs on GitHub Actions for purchasing, pricing and finance, integrated with the Tiny ERP and Mercado Livre APIs, with a dashboard to monitor each agent and send it orders (private repository; [architecture write-up here](https://github.com/diogozani/how-agents-run-a-store))
 
 **Tools:** Python, SQL, Git, Docker, GitHub Actions, REST APIs, Google Ads, GA4, server-side Google Tag Manager
 
