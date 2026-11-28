@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Diogo
 
-<!--
-**diogozani/diogozani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Python developer based in Florianópolis, Brazil. Before writing code I spent 10 years running e-commerce for an auto parts business: ERP, marketplaces, paid media and tracking. Now I build the tools I wish I'd had back then.
 
-Here are some ideas to get you started:
+**What I work on**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [zpl-to-pdf](https://github.com/diogozani/zpl-to-pdf): converts marketplace ZPL shipping labels to PDF in the browser. [Live demo](https://etiquetas-idealcooler.vercel.app)
+- [idc-agentes](https://github.com/diogozani/idc-agentes): daily low-stock alert for Tiny ERP, with a reorder report sent by email
+- An agent system that runs a real store: scheduled Python jobs on GitHub Actions for purchasing, pricing and finance, integrated with the Tiny ERP and Mercado Livre APIs, with a dashboard to monitor each agent and send it orders (private repository, public write-up coming)
+
+**Tools:** Python, SQL, Git, Docker, GitHub Actions, REST APIs, Google Ads, GA4, server-side Google Tag Manager
+
+**How I work:** I use AI coding tools daily and review everything I ship.
+
+**Languages:** Portuguese (native), English (fluent), Italian and Spanish (intermediate)
+
+---
+
+Em português: desenvolvedor Python com foco em automação e integrações para e-commerce (ERP, marketplaces e Google Ads).
