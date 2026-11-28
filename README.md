@@ -12,6 +12,8 @@ I'm a Python developer based in São Paulo, Brazil. Before writing code I spent 
 
 **Languages:** Portuguese (native), English (fluent), Italian and Spanish (intermediate)
 
+**Fun fact:** I got into programming by scripting [OpenKore](https://github.com/OpenKore/openkore), the open-source Ragnarok Online bot. My first agent farmed Porings. The current ones restock a real store.
+
 ---
 
 Em português: desenvolvedor Python com foco em automação e integrações para e-commerce (ERP, marketplaces e Google Ads).
