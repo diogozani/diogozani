@@ -1,6 +1,6 @@
 # Hi, I'm Diogo
 
-I'm a Python developer based in Florianópolis, Brazil. Before writing code I spent 10 years running e-commerce for an auto parts business: ERP, marketplaces, paid media and tracking. Now I build the tools I wish I'd had back then.
+I'm a Python developer based in São Paulo, Brazil. Before writing code I spent 10 years running e-commerce for an auto parts business: ERP, marketplaces, paid media and tracking. Now I build the tools I wish I'd had back then.
 
 **What I work on**
 
