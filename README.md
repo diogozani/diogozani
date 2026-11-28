@@ -8,7 +8,7 @@ I'm a Python developer based in São Paulo, Brazil. Before writing code I spent 
 
 **Tools:** Python, SQL, Git, Docker, GitHub Actions, REST APIs, Google Ads, GA4, server-side Google Tag Manager
 
-**How I work:** I use AI coding tools daily and review everything I ship.
+**How I work:** Backend first. I build APIs, integrations and scheduled jobs in Python, starting from the business rule and working back to the code. I use AI coding tools daily and review everything I ship.
 
 **Languages:** Portuguese (native), English (fluent), Italian and Spanish (intermediate)
 
