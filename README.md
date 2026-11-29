@@ -17,5 +17,3 @@ I'm a backend Python developer based in São Paulo, Brazil. Before writing code 
 **Fun fact:** I got into programming in 2007 by scripting [OpenKore](https://github.com/OpenKore/openkore), the open-source Ragnarok Online bot. My first agent farmed Porings. The current ones restock a real store.
 
 ---
-
-Em português: desenvolvedor Python com foco em automação e integrações para e-commerce (ERP, marketplaces e Google Ads).
